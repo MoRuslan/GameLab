@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameLab</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body id="top">
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="#top" class="logo">Game<span>Lab</span></a>
+            <nav class="site-nav">
+                <a href="#top">Головна</a>
+                <a href="#apps">Ігри</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-container">
+
+        <div class="welcome-section">
+            <p class="subtitle"> Welcome to GameLab</p>
+            <h1>
+                Обирай гру<br>
+                <span>та починай!</span>
+            </h1>
+            <p class="description">Обери гру, щоб розпочати.</p>
+        </div>
+
+        <div class="user-section">
+            <form id="welcomeForm" novalidate>
+                <label for="userName">Як тебе звати?</label>
+
+                <div class="name-row">
+                    <input type="text" id="userName" class="form-control" placeholder="Введи своє ім’я" maxlength="30" required>
+                    <button type="submit" class="btn welcome-button">Підтвердити</button>
+                </div>
+                <div id="nameError" class="error-message"></div>
+                <p id="welcomeMessage" class="welcome-message"></p>
+            </form>
+        </div>
+
+        <section class="apps-section" id="apps">
+
+            <div class="section-heading">
+                <h2>Наші ігри</h2>
+            </div>
+
+            <div id="appCarousel" class="carousel slide" data-bs-interval="false">
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+                        <div class="app-card">
+                            <div class="app-image purple">
+                                <span class="app-icon">✦</span>
+                            </div>
+                            <div class="app-content">
+                                <span class="app-label">Лабораторна №7</span>
+                                <h3>Magic Ball</h3>
+                                <p>Постав запитання та отримай відповідь від магічної кулі.</p>
+                                <a href="https://moruslan.github.io/Magic-ball/" target="_blank" rel="noopener noreferrer" class="app-button">
+                                    Відкрити застосунок
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="app-card">
+                            <div class="app-image blue">
+                                <span class="app-icon">↑</span>
+                            </div>
+                            <div class="app-content">
+                                <span class="app-label">Лабораторна №8</span>
+                                <h3>Higher Number</h3>
+                                <p>Підкидай кубики та перевір свою удачу.</p>
+                                <a href="https://moruslan.github.io/Higher-Number/" target="_blank" rel="noopener noreferrer" class="app-button">
+                                    Відкрити застосунок
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="app-card">
+                            <div class="app-image green">
+                                <span class="app-icon">21</span>
+                            </div>
+                            <div class="app-content">
+                                <span class="app-label">Лабораторна №9</span>
+                                <h3>21 Game</h3>
+                                <p>Зіграйте в карткову гру та спробуйте набрати 21.</p>
+                                <a href="https://moruslan.github.io/21-Game/" target="_blank" rel="noopener noreferrer" class="app-button">
+                                    Відкрити застосунок
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="app-card">
+                            <div class="app-image orange">
+                                <span class="app-icon">▦</span>
+                            </div>
+                            <div class="app-content">
+                                <span class="app-label">Лабораторна №10</span>
+                                <h3>Slot Machine</h3>
+                                <p>Запусти барабани та вигравай.</p>
+                                <a href="https://moruslan.github.io/Slot-machine/" target="_blank" rel="noopener noreferrer" class="app-button">
+                                    Відкрити застосунок
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#appCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#appCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+
+            <div class="carousel-navigation">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#appCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#appCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#appCarousel" data-bs-slide-to="2"></button>
+                    <button type="button" data-bs-target="#appCarousel" data-bs-slide-to="3"></button>
+                </div>
+                <span id="slideCounter">1 / 4</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="logo">Game<span>Lab</span></div>
+            <p>HTML5 - CSS3 - Bootstrap - JavaScript - jQuery</p>
+        </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="Script/script.js"></script>
+</body>
+</html>
